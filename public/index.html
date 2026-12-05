@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetCode GitHub Auto-Center | adminsharpcode</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">LC</div>
+        <div>
+          <h1>LeetCode Auto-Center</h1>
+          <p class="subtitle">
+            <a href="https://github.com/adminsharpcode/leetcode-solutions-java" target="_blank" rel="noopener">
+              adminsharpcode/leetcode-solutions-java
+            </a>
+            <span id="lastSyncText"> · Syncing live…</span>
+          </p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="refreshBtn" class="btn btn-ghost" type="button" title="Refresh from GitHub">Refresh Live</button>
+        <button id="syncDocsBtn" class="btn btn-ghost" type="button" title="Rebuild README & ZIP on GitHub">Sync README &amp; ZIP</button>
+        <button id="settingsBtn" class="btn btn-ghost" type="button">Settings</button>
+      </div>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-label">Active on GitHub</span>
+        <strong class="stat-value" id="statActive">—</strong>
+        <span class="stat-sub">Root Java solutions</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Today (IST)</span>
+        <strong class="stat-value" id="statToday">—</strong>
+        <span class="stat-sub" id="statTodaySub">Checking today's commits…</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">11-Week Queue</span>
+        <strong class="stat-value" id="statRemaining">—</strong>
+        <span class="stat-sub" id="statRemainingSub">Loading queue…</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Auth Bridge</span>
+        <strong class="stat-value" id="statAuth">—</strong>
+        <span class="stat-sub" id="statAuthSub">Checking token status…</span>
+      </div>
+    </section>
+
+    <section class="hero-card" id="heroCard">
+      <div class="hero-header">
+        <div>
+          <span class="pill" id="nextBatchPill">NEXT QUEUED BATCH</span>
+          <h2 id="nextBatchTitle">Loading next batch from GitHub…</h2>
+          <p id="nextBatchDesc" class="hero-desc">Detecting committed vs queued files live on main branch.</p>
+        </div>
+        <button id="pushNextBtn" class="btn btn-primary" type="button" disabled>
+          Push Today's 6 Solutions
+        </button>
+      </div>
+
+      <div id="authNotice" class="alert hidden">
+        <span>GitHub write token not detected on server. Open <strong>Settings</strong> to save a GitHub PAT in browser storage, or set <code>GITHUB_TOKEN</code> in Vercel Environment Variables.</span>
+        <button id="openSettingsInline" class="btn btn-small" type="button">Configure</button>
+      </div>
+
+      <div id="submitLog" class="submit-log hidden"></div>
+
+      <div id="nextProblemsGrid" class="problems-grid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>Weeks 4–14 Suite Roadmap</h3>
+          <p class="panel-sub">All queued Java solutions across 11 weeks (6 problems / day). Click any week to inspect or run a specific day.</p>
+        </div>
+        <div class="filter-pills">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="pending" type="button">Pending</button>
+          <button class="chip" data-filter="completed" type="button">Completed</button>
+        </div>
+      </div>
+      <div id="weeksContainer" class="weeks-list"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>Recent GitHub Commits (<code>main</code>)</h3>
+          <p class="panel-sub">Live commit feed straight from GitHub API.</p>
+        </div>
+      </div>
+      <div id="commitsContainer" class="commits-list"></div>
+    </section>
+  </div>
+
+  <dialog id="settingsDialog" class="modal">
+    <form method="dialog" id="settingsForm" class="modal-card">
+      <div class="modal-head">
+        <h3>Connection &amp; Security Settings</h3>
+        <button id="closeSettingsBtn" type="button" class="btn-icon" aria-label="Close">✕</button>
+      </div>
+      <p class="modal-note">
+        Recommended: set <code>GITHUB_TOKEN</code> (and optional <code>SUBMIT_PIN</code>) inside Vercel Project Settings &rarr; Environment Variables so you never type credentials again. Alternatively, paste them below to store locally in this browser.
+      </p>
+      <label class="field">
+        <span>GitHub Personal Access Token (optional if Vercel env set)</span>
+        <input id="tokenInput" type="password" placeholder="ghp_... or github_pat_..." autocomplete="off" />
+      </label>
+      <label class="field">
+        <span>Dashboard PIN (if SUBMIT_PIN is set on Vercel)</span>
+        <input id="pinInput" type="password" placeholder="Optional PIN" autocomplete="off" />
+      </label>
+      <div class="modal-actions">
+        <button id="clearAuthBtn" type="button" class="btn btn-ghost">Clear Saved</button>
+        <button id="saveAuthBtn" type="submit" class="btn btn-primary">Save &amp; Sync</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>

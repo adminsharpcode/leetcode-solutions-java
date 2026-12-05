@@ -18,8 +18,8 @@ echo "[*] Configuring Git identity..."
 git config --global user.name "adminsharpcode"
 git config --global user.email "57152749+adminsharpcode@users.noreply.github.com"
 
-echo "[*] Making all daily shell scripts executable..."
-chmod +x day*.sh run_day.sh
+echo "[*] Making all automation scripts executable..."
+chmod +x auto_submit.sh run_day.sh
 
 echo ""
 echo "=================================================="
@@ -30,8 +30,6 @@ echo "   gh auth login"
 echo "Select: GitHub.com -> HTTPS -> Login with a web browser"
 echo ""
 echo "Then each day, simply run:"
-echo "   ./run_day.sh 1   (Day 1)"
-echo "   ./run_day.sh 2   (Day 2)"
-echo "   ..."
-echo "   ./run_day.sh 7   (Day 7)"
+echo "   ./auto_submit.sh         (Auto-detects & submits next 6 problems)"
+echo "   ./auto_submit.sh status  (Checks multi-week progress)"
 echo "=================================================="

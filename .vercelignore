@@ -1,0 +1,14 @@
+node_modules
+.playwright_session
+.leetcode_storage.json
+*.zip
+*.class
+staging
+scripts
+LC*.java
+day*.sh
+auto_submit.sh
+run_day.sh
+termux_setup.sh
+TRAVEL_GUIDE.md
+README.md

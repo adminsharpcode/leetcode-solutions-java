@@ -20,75 +20,75 @@ fi
 echo "[*] Syncing with remote repository..."
 git pull --rebase origin main || true
 
-# [1/6] LC0085_MaximalRectangle.java
-echo "[*] Processing [1/6]: LC0085 Maximal Rectangle..."
-if [ -f "./LC0085_MaximalRectangle.java" ] && git ls-files --error-unmatch "./LC0085_MaximalRectangle.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0085_MaximalRectangle.java"; then
-    echo "    [✓] LC0085_MaximalRectangle.java is already committed in git repository."
+# [1/6] LC0252_MeetingRooms.java
+echo "[*] Processing [1/6]: LC0252 Meeting Rooms..."
+if [ -f "./LC0252_MeetingRooms.java" ] && git ls-files --error-unmatch "./LC0252_MeetingRooms.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0252_MeetingRooms.java"; then
+    echo "    [✓] LC0252_MeetingRooms.java is already committed in git repository."
 else
-    cp "staging/day2/LC0085_MaximalRectangle.java" "./LC0085_MaximalRectangle.java"
-    git add "LC0085_MaximalRectangle.java"
-    git commit -m "feat(leetcode): solve LC0085 Maximal Rectangle in Java"
-    echo "    [+] Committed [1/6]: LC0085 Maximal Rectangle"
+    cp "staging/day2/LC0252_MeetingRooms.java" "./LC0252_MeetingRooms.java"
+    git add "LC0252_MeetingRooms.java"
+    git commit -m "feat(leetcode): solve LC0252 Meeting Rooms in Java"
+    echo "    [+] Committed [1/6]: LC0252 Meeting Rooms"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [2/6] LC0316_RemoveDuplicateLetters.java
-echo "[*] Processing [2/6]: LC0316 Remove Duplicate Letters..."
-if [ -f "./LC0316_RemoveDuplicateLetters.java" ] && git ls-files --error-unmatch "./LC0316_RemoveDuplicateLetters.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0316_RemoveDuplicateLetters.java"; then
-    echo "    [✓] LC0316_RemoveDuplicateLetters.java is already committed in git repository."
+# [2/6] LC0253_MeetingRoomsII.java
+echo "[*] Processing [2/6]: LC0253 Meeting Rooms II..."
+if [ -f "./LC0253_MeetingRoomsII.java" ] && git ls-files --error-unmatch "./LC0253_MeetingRoomsII.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0253_MeetingRoomsII.java"; then
+    echo "    [✓] LC0253_MeetingRoomsII.java is already committed in git repository."
 else
-    cp "staging/day2/LC0316_RemoveDuplicateLetters.java" "./LC0316_RemoveDuplicateLetters.java"
-    git add "LC0316_RemoveDuplicateLetters.java"
-    git commit -m "feat(leetcode): solve LC0316 Remove Duplicate Letters in Java"
-    echo "    [+] Committed [2/6]: LC0316 Remove Duplicate Letters"
+    cp "staging/day2/LC0253_MeetingRoomsII.java" "./LC0253_MeetingRoomsII.java"
+    git add "LC0253_MeetingRoomsII.java"
+    git commit -m "feat(leetcode): solve LC0253 Meeting Rooms II in Java"
+    echo "    [+] Committed [2/6]: LC0253 Meeting Rooms II"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [3/6] LC0394_DecodeString.java
-echo "[*] Processing [3/6]: LC0394 Decode String..."
-if [ -f "./LC0394_DecodeString.java" ] && git ls-files --error-unmatch "./LC0394_DecodeString.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0394_DecodeString.java"; then
-    echo "    [✓] LC0394_DecodeString.java is already committed in git repository."
+# [3/6] LC0452_MinArrowsBurstBalloons.java
+echo "[*] Processing [3/6]: LC0452 Minimum Number of Arrows to Burst Balloons..."
+if [ -f "./LC0452_MinArrowsBurstBalloons.java" ] && git ls-files --error-unmatch "./LC0452_MinArrowsBurstBalloons.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0452_MinArrowsBurstBalloons.java"; then
+    echo "    [✓] LC0452_MinArrowsBurstBalloons.java is already committed in git repository."
 else
-    cp "staging/day2/LC0394_DecodeString.java" "./LC0394_DecodeString.java"
-    git add "LC0394_DecodeString.java"
-    git commit -m "feat(leetcode): solve LC0394 Decode String in Java"
-    echo "    [+] Committed [3/6]: LC0394 Decode String"
+    cp "staging/day2/LC0452_MinArrowsBurstBalloons.java" "./LC0452_MinArrowsBurstBalloons.java"
+    git add "LC0452_MinArrowsBurstBalloons.java"
+    git commit -m "feat(leetcode): solve LC0452 Minimum Number of Arrows to Burst Balloons in Java"
+    echo "    [+] Committed [3/6]: LC0452 Minimum Number of Arrows to Burst Balloons"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [4/6] LC0496_NextGreaterElementI.java
-echo "[*] Processing [4/6]: LC0496 Next Greater Element I..."
-if [ -f "./LC0496_NextGreaterElementI.java" ] && git ls-files --error-unmatch "./LC0496_NextGreaterElementI.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0496_NextGreaterElementI.java"; then
-    echo "    [✓] LC0496_NextGreaterElementI.java is already committed in git repository."
+# [4/6] LC0621_TaskScheduler.java
+echo "[*] Processing [4/6]: LC0621 Task Scheduler..."
+if [ -f "./LC0621_TaskScheduler.java" ] && git ls-files --error-unmatch "./LC0621_TaskScheduler.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0621_TaskScheduler.java"; then
+    echo "    [✓] LC0621_TaskScheduler.java is already committed in git repository."
 else
-    cp "staging/day2/LC0496_NextGreaterElementI.java" "./LC0496_NextGreaterElementI.java"
-    git add "LC0496_NextGreaterElementI.java"
-    git commit -m "feat(leetcode): solve LC0496 Next Greater Element I in Java"
-    echo "    [+] Committed [4/6]: LC0496 Next Greater Element I"
+    cp "staging/day2/LC0621_TaskScheduler.java" "./LC0621_TaskScheduler.java"
+    git add "LC0621_TaskScheduler.java"
+    git commit -m "feat(leetcode): solve LC0621 Task Scheduler in Java"
+    echo "    [+] Committed [4/6]: LC0621 Task Scheduler"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [5/6] LC0503_NextGreaterElementII.java
-echo "[*] Processing [5/6]: LC0503 Next Greater Element II..."
-if [ -f "./LC0503_NextGreaterElementII.java" ] && git ls-files --error-unmatch "./LC0503_NextGreaterElementII.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0503_NextGreaterElementII.java"; then
-    echo "    [✓] LC0503_NextGreaterElementII.java is already committed in git repository."
+# [5/6] LC0763_PartitionLabels.java
+echo "[*] Processing [5/6]: LC0763 Partition Labels..."
+if [ -f "./LC0763_PartitionLabels.java" ] && git ls-files --error-unmatch "./LC0763_PartitionLabels.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0763_PartitionLabels.java"; then
+    echo "    [✓] LC0763_PartitionLabels.java is already committed in git repository."
 else
-    cp "staging/day2/LC0503_NextGreaterElementII.java" "./LC0503_NextGreaterElementII.java"
-    git add "LC0503_NextGreaterElementII.java"
-    git commit -m "feat(leetcode): solve LC0503 Next Greater Element II in Java"
-    echo "    [+] Committed [5/6]: LC0503 Next Greater Element II"
+    cp "staging/day2/LC0763_PartitionLabels.java" "./LC0763_PartitionLabels.java"
+    git add "LC0763_PartitionLabels.java"
+    git commit -m "feat(leetcode): solve LC0763 Partition Labels in Java"
+    echo "    [+] Committed [5/6]: LC0763 Partition Labels"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [6/6] LC0739_DailyTemperatures.java
-echo "[*] Processing [6/6]: LC0739 Daily Temperatures..."
-if [ -f "./LC0739_DailyTemperatures.java" ] && git ls-files --error-unmatch "./LC0739_DailyTemperatures.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0739_DailyTemperatures.java"; then
-    echo "    [✓] LC0739_DailyTemperatures.java is already committed in git repository."
+# [6/6] LC0846_HandOfStraights.java
+echo "[*] Processing [6/6]: LC0846 Hand of Straights..."
+if [ -f "./LC0846_HandOfStraights.java" ] && git ls-files --error-unmatch "./LC0846_HandOfStraights.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0846_HandOfStraights.java"; then
+    echo "    [✓] LC0846_HandOfStraights.java is already committed in git repository."
 else
-    cp "staging/day2/LC0739_DailyTemperatures.java" "./LC0739_DailyTemperatures.java"
-    git add "LC0739_DailyTemperatures.java"
-    git commit -m "feat(leetcode): solve LC0739 Daily Temperatures in Java"
-    echo "    [+] Committed [6/6]: LC0739 Daily Temperatures"
+    cp "staging/day2/LC0846_HandOfStraights.java" "./LC0846_HandOfStraights.java"
+    git add "LC0846_HandOfStraights.java"
+    git commit -m "feat(leetcode): solve LC0846 Hand of Straights in Java"
+    echo "    [+] Committed [6/6]: LC0846 Hand of Straights"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 

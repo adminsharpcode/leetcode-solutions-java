@@ -14,22 +14,18 @@ echo "================================================================"
 echo "⚡ LeetCode Auto-Detector & Submission Engine"
 echo "================================================================"
 
-# Verify git
 if ! command -v git &> /dev/null; then
     echo "[-] Git is not installed. In Termux, run: pkg install git"
     exit 1
 fi
 
-# Sync remote first
 echo "[*] Fetching latest status from GitHub..."
 git pull --rebase origin main 2>/dev/null || true
 
-# Count total problems in root
 TOTAL_ROOT=$(find . -maxdepth 1 -name "LC*.java" | wc -l | tr -d ' ')
 echo "[*] Total Java solutions currently active in root: $TOTAL_ROOT"
 echo "----------------------------------------------------------------"
 
-# Scan staging/day1 through staging/day7
 NEXT_DAY=""
 ALL_DONE=true
 

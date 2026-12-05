@@ -20,75 +20,75 @@ fi
 echo "[*] Syncing with remote repository..."
 git pull --rebase origin main || true
 
-# [1/6] LC0190_ReverseBits.java
-echo "[*] Processing [1/6]: LC0190 Reverse Bits..."
-if [ -f "./LC0190_ReverseBits.java" ] && git ls-files --error-unmatch "./LC0190_ReverseBits.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0190_ReverseBits.java"; then
-    echo "    [✓] LC0190_ReverseBits.java is already committed in git repository."
+# [1/6] LC0684_RedundantConnection.java
+echo "[*] Processing [1/6]: LC0684 Redundant Connection..."
+if [ -f "./LC0684_RedundantConnection.java" ] && git ls-files --error-unmatch "./LC0684_RedundantConnection.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0684_RedundantConnection.java"; then
+    echo "    [✓] LC0684_RedundantConnection.java is already committed in git repository."
 else
-    cp "staging/day4/LC0190_ReverseBits.java" "./LC0190_ReverseBits.java"
-    git add "LC0190_ReverseBits.java"
-    git commit -m "feat(leetcode): solve LC0190 Reverse Bits in Java"
-    echo "    [+] Committed [1/6]: LC0190 Reverse Bits"
+    cp "staging/day4/LC0684_RedundantConnection.java" "./LC0684_RedundantConnection.java"
+    git add "LC0684_RedundantConnection.java"
+    git commit -m "feat(leetcode): solve LC0684 Redundant Connection in Java"
+    echo "    [+] Committed [1/6]: LC0684 Redundant Connection"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [2/6] LC0191_NumberOf1Bits.java
-echo "[*] Processing [2/6]: LC0191 Number of 1 Bits..."
-if [ -f "./LC0191_NumberOf1Bits.java" ] && git ls-files --error-unmatch "./LC0191_NumberOf1Bits.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0191_NumberOf1Bits.java"; then
-    echo "    [✓] LC0191_NumberOf1Bits.java is already committed in git repository."
+# [2/6] LC0743_NetworkDelayTime.java
+echo "[*] Processing [2/6]: LC0743 Network Delay Time..."
+if [ -f "./LC0743_NetworkDelayTime.java" ] && git ls-files --error-unmatch "./LC0743_NetworkDelayTime.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0743_NetworkDelayTime.java"; then
+    echo "    [✓] LC0743_NetworkDelayTime.java is already committed in git repository."
 else
-    cp "staging/day4/LC0191_NumberOf1Bits.java" "./LC0191_NumberOf1Bits.java"
-    git add "LC0191_NumberOf1Bits.java"
-    git commit -m "feat(leetcode): solve LC0191 Number of 1 Bits in Java"
-    echo "    [+] Committed [2/6]: LC0191 Number of 1 Bits"
+    cp "staging/day4/LC0743_NetworkDelayTime.java" "./LC0743_NetworkDelayTime.java"
+    git add "LC0743_NetworkDelayTime.java"
+    git commit -m "feat(leetcode): solve LC0743 Network Delay Time in Java"
+    echo "    [+] Committed [2/6]: LC0743 Network Delay Time"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [3/6] LC0231_PowerOfTwo.java
-echo "[*] Processing [3/6]: LC0231 Power of Two..."
-if [ -f "./LC0231_PowerOfTwo.java" ] && git ls-files --error-unmatch "./LC0231_PowerOfTwo.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0231_PowerOfTwo.java"; then
-    echo "    [✓] LC0231_PowerOfTwo.java is already committed in git repository."
+# [3/6] LC0787_CheapestFlightsWithinKStops.java
+echo "[*] Processing [3/6]: LC0787 Cheapest Flights Within K Stops..."
+if [ -f "./LC0787_CheapestFlightsWithinKStops.java" ] && git ls-files --error-unmatch "./LC0787_CheapestFlightsWithinKStops.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0787_CheapestFlightsWithinKStops.java"; then
+    echo "    [✓] LC0787_CheapestFlightsWithinKStops.java is already committed in git repository."
 else
-    cp "staging/day4/LC0231_PowerOfTwo.java" "./LC0231_PowerOfTwo.java"
-    git add "LC0231_PowerOfTwo.java"
-    git commit -m "feat(leetcode): solve LC0231 Power of Two in Java"
-    echo "    [+] Committed [3/6]: LC0231 Power of Two"
+    cp "staging/day4/LC0787_CheapestFlightsWithinKStops.java" "./LC0787_CheapestFlightsWithinKStops.java"
+    git add "LC0787_CheapestFlightsWithinKStops.java"
+    git commit -m "feat(leetcode): solve LC0787 Cheapest Flights Within K Stops in Java"
+    echo "    [+] Committed [3/6]: LC0787 Cheapest Flights Within K Stops"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [4/6] LC0260_SingleNumberIII.java
-echo "[*] Processing [4/6]: LC0260 Single Number III..."
-if [ -f "./LC0260_SingleNumberIII.java" ] && git ls-files --error-unmatch "./LC0260_SingleNumberIII.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0260_SingleNumberIII.java"; then
-    echo "    [✓] LC0260_SingleNumberIII.java is already committed in git repository."
+# [4/6] LC0994_RottingOranges.java
+echo "[*] Processing [4/6]: LC0994 Rotting Oranges..."
+if [ -f "./LC0994_RottingOranges.java" ] && git ls-files --error-unmatch "./LC0994_RottingOranges.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0994_RottingOranges.java"; then
+    echo "    [✓] LC0994_RottingOranges.java is already committed in git repository."
 else
-    cp "staging/day4/LC0260_SingleNumberIII.java" "./LC0260_SingleNumberIII.java"
-    git add "LC0260_SingleNumberIII.java"
-    git commit -m "feat(leetcode): solve LC0260 Single Number III in Java"
-    echo "    [+] Committed [4/6]: LC0260 Single Number III"
+    cp "staging/day4/LC0994_RottingOranges.java" "./LC0994_RottingOranges.java"
+    git add "LC0994_RottingOranges.java"
+    git commit -m "feat(leetcode): solve LC0994 Rotting Oranges in Java"
+    echo "    [+] Committed [4/6]: LC0994 Rotting Oranges"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [5/6] LC0268_MissingNumber.java
-echo "[*] Processing [5/6]: LC0268 Missing Number..."
-if [ -f "./LC0268_MissingNumber.java" ] && git ls-files --error-unmatch "./LC0268_MissingNumber.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0268_MissingNumber.java"; then
-    echo "    [✓] LC0268_MissingNumber.java is already committed in git repository."
+# [5/6] LC1091_ShortestPathBinaryMatrix.java
+echo "[*] Processing [5/6]: LC1091 Shortest Path in Binary Matrix..."
+if [ -f "./LC1091_ShortestPathBinaryMatrix.java" ] && git ls-files --error-unmatch "./LC1091_ShortestPathBinaryMatrix.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC1091_ShortestPathBinaryMatrix.java"; then
+    echo "    [✓] LC1091_ShortestPathBinaryMatrix.java is already committed in git repository."
 else
-    cp "staging/day4/LC0268_MissingNumber.java" "./LC0268_MissingNumber.java"
-    git add "LC0268_MissingNumber.java"
-    git commit -m "feat(leetcode): solve LC0268 Missing Number in Java"
-    echo "    [+] Committed [5/6]: LC0268 Missing Number"
+    cp "staging/day4/LC1091_ShortestPathBinaryMatrix.java" "./LC1091_ShortestPathBinaryMatrix.java"
+    git add "LC1091_ShortestPathBinaryMatrix.java"
+    git commit -m "feat(leetcode): solve LC1091 Shortest Path in Binary Matrix in Java"
+    echo "    [+] Committed [5/6]: LC1091 Shortest Path in Binary Matrix"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [6/6] LC0371_SumOfTwoIntegers.java
-echo "[*] Processing [6/6]: LC0371 Sum of Two Integers..."
-if [ -f "./LC0371_SumOfTwoIntegers.java" ] && git ls-files --error-unmatch "./LC0371_SumOfTwoIntegers.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0371_SumOfTwoIntegers.java"; then
-    echo "    [✓] LC0371_SumOfTwoIntegers.java is already committed in git repository."
+# [6/6] LC1584_MinCostConnectAllPoints.java
+echo "[*] Processing [6/6]: LC1584 Min Cost to Connect All Points..."
+if [ -f "./LC1584_MinCostConnectAllPoints.java" ] && git ls-files --error-unmatch "./LC1584_MinCostConnectAllPoints.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC1584_MinCostConnectAllPoints.java"; then
+    echo "    [✓] LC1584_MinCostConnectAllPoints.java is already committed in git repository."
 else
-    cp "staging/day4/LC0371_SumOfTwoIntegers.java" "./LC0371_SumOfTwoIntegers.java"
-    git add "LC0371_SumOfTwoIntegers.java"
-    git commit -m "feat(leetcode): solve LC0371 Sum of Two Integers in Java"
-    echo "    [+] Committed [6/6]: LC0371 Sum of Two Integers"
+    cp "staging/day4/LC1584_MinCostConnectAllPoints.java" "./LC1584_MinCostConnectAllPoints.java"
+    git add "LC1584_MinCostConnectAllPoints.java"
+    git commit -m "feat(leetcode): solve LC1584 Min Cost to Connect All Points in Java"
+    echo "    [+] Committed [6/6]: LC1584 Min Cost to Connect All Points"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 

@@ -20,75 +20,75 @@ fi
 echo "[*] Syncing with remote repository..."
 git pull --rebase origin main || true
 
-# [1/6] LC0297_SerializeDeserializeBinaryTree.java
-echo "[*] Processing [1/6]: LC0297 Serialize and Deserialize Binary Tree..."
-if [ -f "./LC0297_SerializeDeserializeBinaryTree.java" ] && git ls-files --error-unmatch "./LC0297_SerializeDeserializeBinaryTree.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0297_SerializeDeserializeBinaryTree.java"; then
-    echo "    [✓] LC0297_SerializeDeserializeBinaryTree.java is already committed in git repository."
+# [1/6] LC0114_FlattenBinaryTreeToLinkedList.java
+echo "[*] Processing [1/6]: LC0114 Flatten Binary Tree to Linked List..."
+if [ -f "./LC0114_FlattenBinaryTreeToLinkedList.java" ] && git ls-files --error-unmatch "./LC0114_FlattenBinaryTreeToLinkedList.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0114_FlattenBinaryTreeToLinkedList.java"; then
+    echo "    [✓] LC0114_FlattenBinaryTreeToLinkedList.java is already committed in git repository."
 else
-    cp "staging/day7/LC0297_SerializeDeserializeBinaryTree.java" "./LC0297_SerializeDeserializeBinaryTree.java"
-    git add "LC0297_SerializeDeserializeBinaryTree.java"
-    git commit -m "feat(leetcode): solve LC0297 Serialize and Deserialize Binary Tree in Java"
-    echo "    [+] Committed [1/6]: LC0297 Serialize and Deserialize Binary Tree"
+    cp "staging/day7/LC0114_FlattenBinaryTreeToLinkedList.java" "./LC0114_FlattenBinaryTreeToLinkedList.java"
+    git add "LC0114_FlattenBinaryTreeToLinkedList.java"
+    git commit -m "feat(leetcode): solve LC0114 Flatten Binary Tree to Linked List in Java"
+    echo "    [+] Committed [1/6]: LC0114 Flatten Binary Tree to Linked List"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [2/6] LC0450_DeleteNodeInBST.java
-echo "[*] Processing [2/6]: LC0450 Delete Node in a BST..."
-if [ -f "./LC0450_DeleteNodeInBST.java" ] && git ls-files --error-unmatch "./LC0450_DeleteNodeInBST.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0450_DeleteNodeInBST.java"; then
-    echo "    [✓] LC0450_DeleteNodeInBST.java is already committed in git repository."
+# [2/6] LC0116_PopulatingNextRightPointers.java
+echo "[*] Processing [2/6]: LC0116 Populating Next Right Pointers in Each Node..."
+if [ -f "./LC0116_PopulatingNextRightPointers.java" ] && git ls-files --error-unmatch "./LC0116_PopulatingNextRightPointers.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0116_PopulatingNextRightPointers.java"; then
+    echo "    [✓] LC0116_PopulatingNextRightPointers.java is already committed in git repository."
 else
-    cp "staging/day7/LC0450_DeleteNodeInBST.java" "./LC0450_DeleteNodeInBST.java"
-    git add "LC0450_DeleteNodeInBST.java"
-    git commit -m "feat(leetcode): solve LC0450 Delete Node in a BST in Java"
-    echo "    [+] Committed [2/6]: LC0450 Delete Node in a BST"
+    cp "staging/day7/LC0116_PopulatingNextRightPointers.java" "./LC0116_PopulatingNextRightPointers.java"
+    git add "LC0116_PopulatingNextRightPointers.java"
+    git commit -m "feat(leetcode): solve LC0116 Populating Next Right Pointers in Each Node in Java"
+    echo "    [+] Committed [2/6]: LC0116 Populating Next Right Pointers in Each Node"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [3/6] LC0538_ConvertBSTToGreaterTree.java
-echo "[*] Processing [3/6]: LC0538 Convert BST to Greater Tree..."
-if [ -f "./LC0538_ConvertBSTToGreaterTree.java" ] && git ls-files --error-unmatch "./LC0538_ConvertBSTToGreaterTree.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0538_ConvertBSTToGreaterTree.java"; then
-    echo "    [✓] LC0538_ConvertBSTToGreaterTree.java is already committed in git repository."
+# [3/6] LC0144_BinaryTreePreorderTraversal.java
+echo "[*] Processing [3/6]: LC0144 Binary Tree Preorder Traversal..."
+if [ -f "./LC0144_BinaryTreePreorderTraversal.java" ] && git ls-files --error-unmatch "./LC0144_BinaryTreePreorderTraversal.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0144_BinaryTreePreorderTraversal.java"; then
+    echo "    [✓] LC0144_BinaryTreePreorderTraversal.java is already committed in git repository."
 else
-    cp "staging/day7/LC0538_ConvertBSTToGreaterTree.java" "./LC0538_ConvertBSTToGreaterTree.java"
-    git add "LC0538_ConvertBSTToGreaterTree.java"
-    git commit -m "feat(leetcode): solve LC0538 Convert BST to Greater Tree in Java"
-    echo "    [+] Committed [3/6]: LC0538 Convert BST to Greater Tree"
+    cp "staging/day7/LC0144_BinaryTreePreorderTraversal.java" "./LC0144_BinaryTreePreorderTraversal.java"
+    git add "LC0144_BinaryTreePreorderTraversal.java"
+    git commit -m "feat(leetcode): solve LC0144 Binary Tree Preorder Traversal in Java"
+    echo "    [+] Committed [3/6]: LC0144 Binary Tree Preorder Traversal"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [4/6] LC0543_DiameterOfBinaryTree.java
-echo "[*] Processing [4/6]: LC0543 Diameter of Binary Tree..."
-if [ -f "./LC0543_DiameterOfBinaryTree.java" ] && git ls-files --error-unmatch "./LC0543_DiameterOfBinaryTree.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0543_DiameterOfBinaryTree.java"; then
-    echo "    [✓] LC0543_DiameterOfBinaryTree.java is already committed in git repository."
+# [4/6] LC0145_BinaryTreePostorderTraversal.java
+echo "[*] Processing [4/6]: LC0145 Binary Tree Postorder Traversal..."
+if [ -f "./LC0145_BinaryTreePostorderTraversal.java" ] && git ls-files --error-unmatch "./LC0145_BinaryTreePostorderTraversal.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0145_BinaryTreePostorderTraversal.java"; then
+    echo "    [✓] LC0145_BinaryTreePostorderTraversal.java is already committed in git repository."
 else
-    cp "staging/day7/LC0543_DiameterOfBinaryTree.java" "./LC0543_DiameterOfBinaryTree.java"
-    git add "LC0543_DiameterOfBinaryTree.java"
-    git commit -m "feat(leetcode): solve LC0543 Diameter of Binary Tree in Java"
-    echo "    [+] Committed [4/6]: LC0543 Diameter of Binary Tree"
+    cp "staging/day7/LC0145_BinaryTreePostorderTraversal.java" "./LC0145_BinaryTreePostorderTraversal.java"
+    git add "LC0145_BinaryTreePostorderTraversal.java"
+    git commit -m "feat(leetcode): solve LC0145 Binary Tree Postorder Traversal in Java"
+    echo "    [+] Committed [4/6]: LC0145 Binary Tree Postorder Traversal"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [5/6] LC0572_SubtreeOfAnotherTree.java
-echo "[*] Processing [5/6]: LC0572 Subtree of Another Tree..."
-if [ -f "./LC0572_SubtreeOfAnotherTree.java" ] && git ls-files --error-unmatch "./LC0572_SubtreeOfAnotherTree.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0572_SubtreeOfAnotherTree.java"; then
-    echo "    [✓] LC0572_SubtreeOfAnotherTree.java is already committed in git repository."
+# [5/6] LC0235_LowestCommonAncestorBST.java
+echo "[*] Processing [5/6]: LC0235 Lowest Common Ancestor of a Binary Search Tree..."
+if [ -f "./LC0235_LowestCommonAncestorBST.java" ] && git ls-files --error-unmatch "./LC0235_LowestCommonAncestorBST.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0235_LowestCommonAncestorBST.java"; then
+    echo "    [✓] LC0235_LowestCommonAncestorBST.java is already committed in git repository."
 else
-    cp "staging/day7/LC0572_SubtreeOfAnotherTree.java" "./LC0572_SubtreeOfAnotherTree.java"
-    git add "LC0572_SubtreeOfAnotherTree.java"
-    git commit -m "feat(leetcode): solve LC0572 Subtree of Another Tree in Java"
-    echo "    [+] Committed [5/6]: LC0572 Subtree of Another Tree"
+    cp "staging/day7/LC0235_LowestCommonAncestorBST.java" "./LC0235_LowestCommonAncestorBST.java"
+    git add "LC0235_LowestCommonAncestorBST.java"
+    git commit -m "feat(leetcode): solve LC0235 Lowest Common Ancestor of a Binary Search Tree in Java"
+    echo "    [+] Committed [5/6]: LC0235 Lowest Common Ancestor of a Binary Search Tree"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 
-# [6/6] LC0652_FindDuplicateSubtrees.java
-echo "[*] Processing [6/6]: LC0652 Find Duplicate Subtrees..."
-if [ -f "./LC0652_FindDuplicateSubtrees.java" ] && git ls-files --error-unmatch "./LC0652_FindDuplicateSubtrees.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0652_FindDuplicateSubtrees.java"; then
-    echo "    [✓] LC0652_FindDuplicateSubtrees.java is already committed in git repository."
+# [6/6] LC0617_MergeTwoBinaryTrees.java
+echo "[*] Processing [6/6]: LC0617 Merge Two Binary Trees..."
+if [ -f "./LC0617_MergeTwoBinaryTrees.java" ] && git ls-files --error-unmatch "./LC0617_MergeTwoBinaryTrees.java" >/dev/null 2>&1 && git diff --quiet HEAD -- "./LC0617_MergeTwoBinaryTrees.java"; then
+    echo "    [✓] LC0617_MergeTwoBinaryTrees.java is already committed in git repository."
 else
-    cp "staging/day7/LC0652_FindDuplicateSubtrees.java" "./LC0652_FindDuplicateSubtrees.java"
-    git add "LC0652_FindDuplicateSubtrees.java"
-    git commit -m "feat(leetcode): solve LC0652 Find Duplicate Subtrees in Java"
-    echo "    [+] Committed [6/6]: LC0652 Find Duplicate Subtrees"
+    cp "staging/day7/LC0617_MergeTwoBinaryTrees.java" "./LC0617_MergeTwoBinaryTrees.java"
+    git add "LC0617_MergeTwoBinaryTrees.java"
+    git commit -m "feat(leetcode): solve LC0617 Merge Two Binary Trees in Java"
+    echo "    [+] Committed [6/6]: LC0617 Merge Two Binary Trees"
     command -v sleep >/dev/null 2>&1 && sleep 2 || true
 fi
 

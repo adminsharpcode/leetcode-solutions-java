@@ -133,11 +133,11 @@ javac *.java
 
 def update_travel_guide():
     print("[*] Updating TRAVEL_GUIDE.md...")
-    guide_content = """# 📱 Termux LeetCode Auto-Submissions Guide (Week 3)
+    guide_content = """# 📱 Termux LeetCode Auto-Submissions Guide (Week 4)
 
 This guide allows you to maintain your GitHub contribution streak effortlessly using Termux on your Android device while traveling.
 
-With the new **Auto-Detector Engine**, you do **not** need to manually check what is uploaded or keep track of which day you are on. Just run one single command each day!
+With the **Auto-Detector Engine**, you do **not** need to manually check what is uploaded or keep track of which day you are on. Just run one single command each day!
 
 ---
 
@@ -171,63 +171,63 @@ If you ever want to see what has been submitted vs what is pending without runni
 
 ---
 
-## 📅 Week 3 Catalog Breakdown (42 Brand New Java Solutions)
+## 📅 Week 4 Catalog Breakdown (42 Brand New Java Solutions)
 
-### 🟢 Day 1: Graphs & BFS / Union Find
-- `LC0127_WordLadder.java` (Hard) — Breadth-First Search / Mutating Characters
-- `LC0130_SurroundedRegions.java` (Medium) — Boundary DFS In-Place Flood Fill
-- `LC0261_GraphValidTree.java` (Medium) — Disjoint Set Union (DSU) Cycle Detection
-- `LC0310_MinimumHeightTrees.java` (Medium) — BFS Topological Leaf Trimming
-- `LC0399_EvaluateDivision.java` (Medium) — Graph DFS Path Product
-- `LC0547_NumberOfProvinces.java` (Medium) — Connected Components DFS / DSU
+### 🟢 Day 1: Backtracking & Permutations / N-Queens
+- `LC0037_SudokuSolver.java` (Hard) — Recursive Constraint Backtracking
+- `LC0047_PermutationsII.java` (Medium) — Sorted Deduplicated Permutations
+- `LC0051_NQueens.java` (Hard) — Diagonal Bit/Boolean Backtracking
+- `LC0052_NQueensII.java` (Hard) — N-Queens Configuration Counting
+- `LC0093_RestoreIPAddresses.java` (Medium) — 4-Octet Segmented Backtracking
+- `LC0131_PalindromePartitioning.java` (Medium) — Palindrome Prefix DFS Partitioning
 
-### 🟢 Day 2: Stack & Monotonic Stack
-- `LC0085_MaximalRectangle.java` (Hard) — Monotonic Stack on 2D Histogram Heights
-- `LC0316_RemoveDuplicateLetters.java` (Medium) — Greedy Monotonic Stack with Frequency Tracking
-- `LC0394_DecodeString.java` (Medium) — Dual Stacks (Multipliers & StringBuffers)
-- `LC0496_NextGreaterElementI.java` (Easy) — Monotonic Decreasing Stack + HashMap
-- `LC0503_NextGreaterElementII.java` (Medium) — Circular Monotonic Decreasing Index Stack
-- `LC0739_DailyTemperatures.java` (Medium) — Monotonic Decreasing Stack Index Spans
+### 🟢 Day 2: Greedy & Intervals / Partitioning
+- `LC0252_MeetingRooms.java` (Easy) — Interval Sort Overlap Check
+- `LC0253_MeetingRoomsII.java` (Medium) — Sort Start + Min-Heap End Times
+- `LC0452_MinArrowsBurstBalloons.java` (Medium) — Right-Endpoint Greedy Scheduling
+- `LC0621_TaskScheduler.java` (Medium) — Max-Frequency Cooldown Frame Formula
+- `LC0763_PartitionLabels.java` (Medium) — Last-Occurrence Greedy Intervals
+- `LC0846_HandOfStraights.java` (Medium) — Sorted `TreeMap` Consecutive Grouping
 
-### 🟢 Day 3: Sliding Window & Two Pointers
-- `LC0030_SubstringConcatenation.java` (Hard) — Fixed-Length Sliding Window with Word Frequency Maps
-- `LC0159_LongestSubstringTwoDistinct.java` (Medium) — Dynamic Sliding Window with 2 Distinct Chars
-- `LC0239_SlidingWindowMaximum.java` (Hard) — Monotonic Decreasing Deque Window Bounds
-- `LC0567_PermutationInString.java` (Medium) — Fixed-Length Frequency Difference Window
-- `LC0632_SmallestRange.java` (Hard) — K-Pointer Min-Heap with Maximum Tracker
-- `LC0643_MaximumAverageSubarrayI.java` (Easy) — Fixed-Length Sliding Window Running Sum
+### 🟢 Day 3: Dynamic Programming (Knapsack, Paths & Strings)
+- `LC0010_RegularExpressionMatching.java` (Hard) — 2D Regex DP (`.` and `*`)
+- `LC0044_WildcardMatching.java` (Hard) — 2D Wildcard DP (`?` and `*`)
+- `LC0221_MaximalSquare.java` (Medium) — 2D Square Side-Length DP
+- `LC0494_TargetSum.java` (Medium) — Subset-Sum Knapsack Reduction DP
+- `LC0746_MinCostClimbingStairs.java` (Easy) — Constant-Space Fibonacci DP
+- `LC1143_LongestCommonSubsequence.java` (Medium) — Classic 2D String LCS DP
 
-### 🟢 Day 4: Bit Manipulation & Math
-- `LC0190_ReverseBits.java` (Easy) — 32-Bit Shift and Mask
-- `LC0191_NumberOf1Bits.java` (Easy) — Brian Kernighan's Bit Manipulation
-- `LC0231_PowerOfTwo.java` (Easy) — Single Set Bit Validation
-- `LC0260_SingleNumberIII.java` (Medium) — Two-Bucket Bit Partitioning by Lowest Diff Bit
-- `LC0268_MissingNumber.java` (Easy) — Gauss Formula / XOR Sum
-- `LC0371_SumOfTwoIntegers.java` (Medium) — Bitwise Adder Simulation (XOR & Carry Shift)
+### 🟢 Day 4: Graphs — Shortest Paths & Minimum Spanning Tree
+- `LC0684_RedundantConnection.java` (Medium) — Disjoint Set Union Cycle Detection
+- `LC0743_NetworkDelayTime.java` (Medium) — Dijkstra Weighted Shortest Path
+- `LC0787_CheapestFlightsWithinKStops.java` (Medium) — Bellman-Ford `k+1` Round Relaxation
+- `LC0994_RottingOranges.java` (Medium) — Multi-Source Grid BFS
+- `LC1091_ShortestPathBinaryMatrix.java` (Medium) — 8-Directional Shortest Path BFS
+- `LC1584_MinCostConnectAllPoints.java` (Medium) — Dense-Graph Prim's MST
 
-### 🟢 Day 5: Dynamic Programming (2D & State Transitions)
-- `LC0097_InterleavingString.java` (Medium) — 2D Matrix Interleaving DP
-- `LC0115_DistinctSubsequences.java` (Hard) — 2D Subsequence Matching DP
-- `LC0132_PalindromePartitioningII.java` (Hard) — Palindrome Table + 1D Min-Cut DP
-- `LC0188_BestTimeToBuyAndSellStockIV.java` (Hard) — K-Transaction Buy/Sell DP
-- `LC0309_BestTimeCooldown.java` (Medium) — 3-State Finite State Machine DP (Held, Sold, Rest)
-- `LC0518_CoinChangeII.java` (Medium) — Unbounded Knapsack / Combinations DP
+### 🟢 Day 5: Heaps, Priority Queues & Design
+- `LC0264_UglyNumberII.java` (Medium) — Three-Pointer Prime Multiple DP
+- `LC0355_DesignTwitter.java` (Medium) — Per-User Tweet Stream + K-Way Heap Merge
+- `LC0502_IPO.java` (Hard) — Capital-Sorted Two-Stage Greedy Max-Heap
+- `LC0692_TopKFrequentWords.java` (Medium) — Size-K Min-Heap Lexicographical Tiebreak
+- `LC0703_KthLargestElementInStream.java` (Easy) — Size-K Streaming Min-Heap
+- `LC0973_KClosestPointsToOrigin.java` (Medium) — Size-K Distance Max-Heap
 
-### 🟢 Day 6: Trie & String Algorithms
-- `LC0211_DesignAddSearchWords.java` (Medium) — 26-Way Trie with Recursive DFS Wildcard Matching
-- `LC0212_WordSearchII.java` (Hard) — 2D Grid DFS Backtracking over Prefix Trie
-- `LC0336_PalindromePairs.java` (Hard) — Reversed Prefix/Suffix Palindrome Matching
-- `LC0421_MaximumXOR.java` (Medium) — Bitwise Prefix Trie Greedy Bit Inversion
-- `LC0472_ConcatenatedWords.java` (Hard) — Dictionary Set + 1D DP Word Formation
-- `LC0648_ReplaceWords.java` (Medium) — Prefix Trie Shortest Root Substitution
+### 🟢 Day 6: Binary Search, Math & Prefix Sums
+- `LC0007_ReverseInteger.java` (Medium) — 32-Bit Signed Overflow Guarded Reversal
+- `LC0009_PalindromeNumber.java` (Easy) — Half-Digit Numeric Reversal
+- `LC0050_PowXN.java` (Medium) — Iterative Binary Exponentiation
+- `LC0204_CountPrimes.java` (Medium) — Sieve of Eratosthenes
+- `LC0525_ContiguousArray.java` (Medium) — Normalized Prefix Sum Earliest-Index Map
+- `LC0560_SubarraySumEqualsK.java` (Medium) — Prefix Sum Frequency `HashMap`
 
-### 🟢 Day 7: Advanced Trees & LCA
-- `LC0297_SerializeDeserializeBinaryTree.java` (Hard) — Preorder DFS with Null Sentinels
-- `LC0450_DeleteNodeInBST.java` (Medium) — BST Key Search + In-Order Successor Deletion
-- `LC0538_ConvertBSTToGreaterTree.java` (Medium) — Reverse In-Order DFS Accumulator
-- `LC0543_DiameterOfBinaryTree.java` (Easy) — Post-Order DFS Max Depth Span
-- `LC0572_SubtreeOfAnotherTree.java` (Easy) — Subtree Equality DFS Traversal
-- `LC0652_FindDuplicateSubtrees.java` (Medium) — Post-Order Serialization HashMap Deduplication
+### 🟢 Day 7: Trees, BST & Traversals
+- `LC0114_FlattenBinaryTreeToLinkedList.java` (Medium) — Morris O(1)-Space Tree Rewiring
+- `LC0116_PopulatingNextRightPointers.java` (Medium) — Level-Order Next Pointer Chaining
+- `LC0144_BinaryTreePreorderTraversal.java` (Easy) — Iterative Stack Preorder Traversal
+- `LC0145_BinaryTreePostorderTraversal.java` (Easy) — Modified Stack Postorder Traversal
+- `LC0235_LowestCommonAncestorBST.java` (Medium) — Iterative BST Split Point Descent
+- `LC0617_MergeTwoBinaryTrees.java` (Easy) — Dual-Tree Recursive Overlay DFS
 
 ---
 

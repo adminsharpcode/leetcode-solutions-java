@@ -114,13 +114,12 @@ for f in "$TARGET_DIR"/LC*.java; do
     [ -e "$f" ] || continue
     COUNT=$((COUNT + 1))
     BNAME="${f##*/}"
-    PROB_TITLE=$(sed -n 's/^ \* Problem: \([0-9]*\)\. \(.*\)$/LC /p' "$f" | head -n 1)
-    if [ -z "$PROB_TITLE" ]; then
-        PROB_TITLE="${BNAME%%_*}"
+    LC_CODE="${BNAME%%_*}"
+    TITLE_PART=$(tr -d '' < "$f" | sed -n 's/^ \* Problem: [0-9][0-9]*\. *//p' | head -n 1)
+    if [ -n "$TITLE_PART" ]; then
+        PROB_TITLE="$LC_CODE $TITLE_PART"
     else
-        NUM_PART=$(echo "$PROB_TITLE" | cut -d' ' -f1 | sed 's/LC//')
-        TITLE_PART=$(echo "$PROB_TITLE" | cut -d' ' -f2-)
-        PROB_TITLE=$(printf "LC%04d %s" "$NUM_PART" "$TITLE_PART")
+        PROB_TITLE="$LC_CODE"
     fi
 
     echo "[*] Processing [$COUNT]: $PROB_TITLE ($BNAME)..."

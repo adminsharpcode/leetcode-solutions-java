@@ -1,6 +1,6 @@
 # LeetCode Solutions in Java 🚀
 
-A curated collection of **185 comprehensive, production-grade Java solutions** to top LeetCode algorithm and data structure problems. Each solution includes problem statement references, algorithmic breakdowns, Big-O time and space complexity analyses, and self-contained executable `main()` test cases.
+A curated collection of **191 comprehensive, production-grade Java solutions** to top LeetCode algorithm and data structure problems. Each solution includes problem statement references, algorithmic breakdowns, Big-O time and space complexity analyses, and self-contained executable `main()` test cases.
 
 ---
 
@@ -25,7 +25,7 @@ To check current progress without submitting:
 
 ---
 
-## 📋 Problem Catalog (185 Solutions)
+## 📋 Problem Catalog (191 Solutions)
 
 | # | Problem ID | Title | Difficulty | Category / Pattern | Time Complexity | Space Complexity | Solution File |
 |---|---|---|---|---|---|---|---|
@@ -173,47 +173,53 @@ To check current progress without submitting:
 | 142 | 239 | Sliding Window Maximum | 🔴 Hard | Array, Queue, Sliding Window, Heap, Monotonic Queue | $O(N)$ | $O(k)$ | [`LC0239_SlidingWindowMaximum.java`](./LC0239_SlidingWindowMaximum.java) |
 | 143 | 240 | SearchA2DMatrixII | 🟡 Medium | Algorithms | $O(M + N)$ | $O(1)$ | [`LC0240_SearchA2DMatrixII.java`](./LC0240_SearchA2DMatrixII.java) |
 | 144 | 242 | Valid Anagram | 🟢 Easy | Hash Table, String, Sorting | $O(N)$ | $O(1)$ (fixed 26-element array)$ | [`LC0242_ValidAnagram.java`](./LC0242_ValidAnagram.java) |
-| 145 | 260 | Single Number III | 🟡 Medium | Array, Bit Manipulation | $O(N)$ | $O(1)$ | [`LC0260_SingleNumberIII.java`](./LC0260_SingleNumberIII.java) |
-| 146 | 261 | Graph Valid Tree | 🟡 Medium | Graph, Union Find, Breadth-First Search | $O(N * alpha(N)$)$ | $O(N)$ | [`LC0261_GraphValidTree.java`](./LC0261_GraphValidTree.java) |
-| 147 | 268 | Missing Number | 🟢 Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | $O(N)$ | $O(1)$ | [`LC0268_MissingNumber.java`](./LC0268_MissingNumber.java) |
-| 148 | 278 | First Bad Version | 🟢 Easy | Binary Search, Interactive | $O(log N)$ | $O(1)$ | [`LC0278_FirstBadVersion.java`](./LC0278_FirstBadVersion.java) |
-| 149 | 279 | Perfect Squares | 🟡 Medium | Math, Dynamic Programming, Breadth-First Search | $O(N * sqrt(N)$)$ | $O(N)$ | [`LC0279_PerfectSquares.java`](./LC0279_PerfectSquares.java) |
-| 150 | 283 | Move Zeroes | 🟢 Easy | Array, Two Pointers | $O(N)$ | $O(1)$ | [`LC0283_MoveZeroes.java`](./LC0283_MoveZeroes.java) |
-| 151 | 295 | Find Median from Data Stream | 🔴 Hard | Two Heaps, Design, Data Stream | addNum: $O(log N)$, findMedian: $O(1)$ | $O(N)$ | [`LC0295_FindMedianFromDataStream.java`](./LC0295_FindMedianFromDataStream.java) |
-| 152 | 297 | Serialize and Deserialize Binary Tree | 🔴 Hard | String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Tree | $O(N)$ | $O(N)$ | [`LC0297_SerializeDeserializeBinaryTree.java`](./LC0297_SerializeDeserializeBinaryTree.java) |
-| 153 | 300 | LongestIncreasingSubsequence | 🟡 Medium | Algorithms | $O(N log N)$ | $O(N)$ | [`LC0300_LongestIncreasingSubsequence.java`](./LC0300_LongestIncreasingSubsequence.java) |
-| 154 | 309 | Best Time to Buy and Sell Stock with Cooldown | 🟡 Medium | Array, Dynamic Programming | $O(N)$ | $O(1)$ | [`LC0309_BestTimeCooldown.java`](./LC0309_BestTimeCooldown.java) |
-| 155 | 310 | Minimum Height Trees | 🟡 Medium | Tree, Breadth-First Search, Graph, Topological Sort | $O(V + E)$ | $O(V + E)$ | [`LC0310_MinimumHeightTrees.java`](./LC0310_MinimumHeightTrees.java) |
-| 156 | 316 | Remove Duplicate Letters | 🟡 Medium | String, Stack, Greedy, Monotonic Stack | $O(N)$ | $O(1)$ auxiliary (26 alphabet characters)$ | [`LC0316_RemoveDuplicateLetters.java`](./LC0316_RemoveDuplicateLetters.java) |
-| 157 | 322 | CoinChange | 🟡 Medium | Algorithms | $O(Amount * Coins.length)$ | $O(Amount)$ | [`LC0322_CoinChange.java`](./LC0322_CoinChange.java) |
-| 158 | 336 | Palindrome Pairs | 🔴 Hard | Array, Hash Table, String, Trie | $O(N * L^2)$ where L is max word length | $O(N * L)$ | [`LC0336_PalindromePairs.java`](./LC0336_PalindromePairs.java) |
-| 159 | 338 | Counting Bits | 🟢 Easy | Dynamic Programming, Bit Manipulation | $O(N)$ | $O(1)$ auxiliary (excluding output array)$ | [`LC0338_CountingBits.java`](./LC0338_CountingBits.java) |
-| 160 | 347 | TopKFrequentElements | 🟡 Medium | Algorithms | $O(N log K)$ | $O(N + K)$ | [`LC0347_TopKFrequentElements.java`](./LC0347_TopKFrequentElements.java) |
-| 161 | 371 | Sum of Two Integers | 🟡 Medium | Math, Bit Manipulation | $O(1)$ - max 32 iterations | $O(1)$ | [`LC0371_SumOfTwoIntegers.java`](./LC0371_SumOfTwoIntegers.java) |
-| 162 | 373 | FindKPairsWithSmallestSums | 🟡 Medium | Algorithms | $O(K log(min(N, K)$)$)$ | $O(min(N, K)$)$ | [`LC0373_FindKPairsWithSmallestSums.java`](./LC0373_FindKPairsWithSmallestSums.java) |
-| 163 | 394 | Decode String | 🟡 Medium | String, Stack, Recursion | $O(maxK * N)$ | $O(N)$ | [`LC0394_DecodeString.java`](./LC0394_DecodeString.java) |
-| 164 | 399 | Evaluate Division | 🟡 Medium | Graph, Depth-First Search, Breadth-First Search, Union Find | $O(Q * (V + E)$)$ | $O(V + E)$ | [`LC0399_EvaluateDivision.java`](./LC0399_EvaluateDivision.java) |
-| 165 | 416 | PartitionEqualSubsetSum | 🟡 Medium | Algorithms | $O(N * Target)$ | $O(Target)$ | [`LC0416_PartitionEqualSubsetSum.java`](./LC0416_PartitionEqualSubsetSum.java) |
-| 166 | 421 | Maximum XOR of Two Numbers in an Array | 🟡 Medium | Array, Hash Table, Bit Manipulation, Trie | $O(32 * N)$ = $O(N)$ | $O(32 * N)$ = $O(N)$ | [`LC0421_MaximumXOR.java`](./LC0421_MaximumXOR.java) |
-| 167 | 424 | LongestRepeatingCharacterReplacement | 🟡 Medium | Algorithms | $O(N)$ | $O(1)$ (26 uppercase English letters)$ | [`LC0424_LongestRepeatingCharacterReplacement.java`](./LC0424_LongestRepeatingCharacterReplacement.java) |
-| 168 | 435 | NonOverlappingIntervals | 🟡 Medium | Algorithms | $O(N log N)$ | $O(1)$ | [`LC0435_NonOverlappingIntervals.java`](./LC0435_NonOverlappingIntervals.java) |
-| 169 | 450 | Delete Node in a BST | 🟡 Medium | Tree, Binary Search Tree, Binary Tree | $O(H)$ where H is tree height | $O(H)$ recursion stack | [`LC0450_DeleteNodeInBST.java`](./LC0450_DeleteNodeInBST.java) |
-| 170 | 472 | Concatenated Words | 🔴 Hard | Array, String, Dynamic Programming, Depth-First Search, Trie | $O(N * L^2)$ | $O(N * L)$ | [`LC0472_ConcatenatedWords.java`](./LC0472_ConcatenatedWords.java) |
-| 171 | 496 | Next Greater Element I | 🟢 Easy | Array, Hash Table, Stack, Monotonic Stack | $O(nums1.length + nums2.length)$ | $O(nums2.length)$ | [`LC0496_NextGreaterElementI.java`](./LC0496_NextGreaterElementI.java) |
-| 172 | 503 | Next Greater Element II | 🟡 Medium | Array, Stack, Monotonic Stack | $O(N)$ | $O(N)$ | [`LC0503_NextGreaterElementII.java`](./LC0503_NextGreaterElementII.java) |
-| 173 | 518 | Coin Change II | 🟡 Medium | Array, Dynamic Programming | $O(amount * coins.length)$ | $O(amount)$ | [`LC0518_CoinChangeII.java`](./LC0518_CoinChangeII.java) |
-| 174 | 538 | Convert BST to Greater Tree | 🟡 Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | $O(N)$ | $O(H)$ | [`LC0538_ConvertBSTToGreaterTree.java`](./LC0538_ConvertBSTToGreaterTree.java) |
-| 175 | 543 | Diameter of Binary Tree | 🟢 Easy | Tree, Depth-First Search, Binary Tree | $O(N)$ | $O(H)$ | [`LC0543_DiameterOfBinaryTree.java`](./LC0543_DiameterOfBinaryTree.java) |
-| 176 | 547 | Number of Provinces | 🟡 Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | $O(N^2)$ | $O(N)$ | [`LC0547_NumberOfProvinces.java`](./LC0547_NumberOfProvinces.java) |
-| 177 | 567 | Permutation in String | 🟡 Medium | Hash Table, Two Pointers, String, Sliding Window | $O(N)$ | $O(1)$ | [`LC0567_PermutationInString.java`](./LC0567_PermutationInString.java) |
-| 178 | 572 | Subtree of Another Tree | 🟢 Easy | Tree, Depth-First Search, String Matching, Binary Tree, Hash Function | $O(M * N)$ | $O(H)$ | [`LC0572_SubtreeOfAnotherTree.java`](./LC0572_SubtreeOfAnotherTree.java) |
-| 179 | 632 | Smallest Range Covering Elements from K Lists | 🔴 Hard | Array, Hash Table, Greedy, Sliding Window, Sorting, Heap | $O(N * log K)$ where N is total elements across all lists | $O(K)$ | [`LC0632_SmallestRange.java`](./LC0632_SmallestRange.java) |
-| 180 | 643 | Maximum Average Subarray I | 🟢 Easy | Array, Sliding Window | $O(N)$ | $O(1)$ | [`LC0643_MaximumAverageSubarrayI.java`](./LC0643_MaximumAverageSubarrayI.java) |
-| 181 | 648 | Replace Words | 🟡 Medium | Array, Hash Table, String, Trie | $O(Dict chars + Sentence chars)$ | $O(Dict chars)$ | [`LC0648_ReplaceWords.java`](./LC0648_ReplaceWords.java) |
-| 182 | 652 | Find Duplicate Subtrees | 🟡 Medium | Hash Table, Tree, Depth-First Search, Binary Tree | $O(N)$ | $O(N)$ | [`LC0652_FindDuplicateSubtrees.java`](./LC0652_FindDuplicateSubtrees.java) |
-| 183 | 704 | Binary Search | 🟢 Easy | Array, Binary Search | $O(log N)$ | $O(1)$ | [`LC0704_BinarySearch.java`](./LC0704_BinarySearch.java) |
-| 184 | 739 | Daily Temperatures | 🟡 Medium | Array, Stack, Monotonic Stack | $O(N)$ | $O(N)$ | [`LC0739_DailyTemperatures.java`](./LC0739_DailyTemperatures.java) |
-| 185 | 875 | Koko Eating Bananas | 🟡 Medium | Array, Binary Search on Answer | $O(N * log(max(piles)$)$)$ | $O(1)$ | [`LC0875_KokoEatingBananas.java`](./LC0875_KokoEatingBananas.java) |
+| 145 | 252 | Meeting Rooms | 🟢 Easy | Array, Sorting | $O(N log N)$ | $O(1)$ | [`LC0252_MeetingRooms.java`](./LC0252_MeetingRooms.java) |
+| 146 | 253 | Meeting Rooms II | 🟡 Medium | Array, Two Pointers, Greedy, Sorting, Heap | $O(N log N)$ | $O(N)$ | [`LC0253_MeetingRoomsII.java`](./LC0253_MeetingRoomsII.java) |
+| 147 | 260 | Single Number III | 🟡 Medium | Array, Bit Manipulation | $O(N)$ | $O(1)$ | [`LC0260_SingleNumberIII.java`](./LC0260_SingleNumberIII.java) |
+| 148 | 261 | Graph Valid Tree | 🟡 Medium | Graph, Union Find, Breadth-First Search | $O(N * alpha(N)$)$ | $O(N)$ | [`LC0261_GraphValidTree.java`](./LC0261_GraphValidTree.java) |
+| 149 | 268 | Missing Number | 🟢 Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | $O(N)$ | $O(1)$ | [`LC0268_MissingNumber.java`](./LC0268_MissingNumber.java) |
+| 150 | 278 | First Bad Version | 🟢 Easy | Binary Search, Interactive | $O(log N)$ | $O(1)$ | [`LC0278_FirstBadVersion.java`](./LC0278_FirstBadVersion.java) |
+| 151 | 279 | Perfect Squares | 🟡 Medium | Math, Dynamic Programming, Breadth-First Search | $O(N * sqrt(N)$)$ | $O(N)$ | [`LC0279_PerfectSquares.java`](./LC0279_PerfectSquares.java) |
+| 152 | 283 | Move Zeroes | 🟢 Easy | Array, Two Pointers | $O(N)$ | $O(1)$ | [`LC0283_MoveZeroes.java`](./LC0283_MoveZeroes.java) |
+| 153 | 295 | Find Median from Data Stream | 🔴 Hard | Two Heaps, Design, Data Stream | addNum: $O(log N)$, findMedian: $O(1)$ | $O(N)$ | [`LC0295_FindMedianFromDataStream.java`](./LC0295_FindMedianFromDataStream.java) |
+| 154 | 297 | Serialize and Deserialize Binary Tree | 🔴 Hard | String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Tree | $O(N)$ | $O(N)$ | [`LC0297_SerializeDeserializeBinaryTree.java`](./LC0297_SerializeDeserializeBinaryTree.java) |
+| 155 | 300 | LongestIncreasingSubsequence | 🟡 Medium | Algorithms | $O(N log N)$ | $O(N)$ | [`LC0300_LongestIncreasingSubsequence.java`](./LC0300_LongestIncreasingSubsequence.java) |
+| 156 | 309 | Best Time to Buy and Sell Stock with Cooldown | 🟡 Medium | Array, Dynamic Programming | $O(N)$ | $O(1)$ | [`LC0309_BestTimeCooldown.java`](./LC0309_BestTimeCooldown.java) |
+| 157 | 310 | Minimum Height Trees | 🟡 Medium | Tree, Breadth-First Search, Graph, Topological Sort | $O(V + E)$ | $O(V + E)$ | [`LC0310_MinimumHeightTrees.java`](./LC0310_MinimumHeightTrees.java) |
+| 158 | 316 | Remove Duplicate Letters | 🟡 Medium | String, Stack, Greedy, Monotonic Stack | $O(N)$ | $O(1)$ auxiliary (26 alphabet characters)$ | [`LC0316_RemoveDuplicateLetters.java`](./LC0316_RemoveDuplicateLetters.java) |
+| 159 | 322 | CoinChange | 🟡 Medium | Algorithms | $O(Amount * Coins.length)$ | $O(Amount)$ | [`LC0322_CoinChange.java`](./LC0322_CoinChange.java) |
+| 160 | 336 | Palindrome Pairs | 🔴 Hard | Array, Hash Table, String, Trie | $O(N * L^2)$ where L is max word length | $O(N * L)$ | [`LC0336_PalindromePairs.java`](./LC0336_PalindromePairs.java) |
+| 161 | 338 | Counting Bits | 🟢 Easy | Dynamic Programming, Bit Manipulation | $O(N)$ | $O(1)$ auxiliary (excluding output array)$ | [`LC0338_CountingBits.java`](./LC0338_CountingBits.java) |
+| 162 | 347 | TopKFrequentElements | 🟡 Medium | Algorithms | $O(N log K)$ | $O(N + K)$ | [`LC0347_TopKFrequentElements.java`](./LC0347_TopKFrequentElements.java) |
+| 163 | 371 | Sum of Two Integers | 🟡 Medium | Math, Bit Manipulation | $O(1)$ - max 32 iterations | $O(1)$ | [`LC0371_SumOfTwoIntegers.java`](./LC0371_SumOfTwoIntegers.java) |
+| 164 | 373 | FindKPairsWithSmallestSums | 🟡 Medium | Algorithms | $O(K log(min(N, K)$)$)$ | $O(min(N, K)$)$ | [`LC0373_FindKPairsWithSmallestSums.java`](./LC0373_FindKPairsWithSmallestSums.java) |
+| 165 | 394 | Decode String | 🟡 Medium | String, Stack, Recursion | $O(maxK * N)$ | $O(N)$ | [`LC0394_DecodeString.java`](./LC0394_DecodeString.java) |
+| 166 | 399 | Evaluate Division | 🟡 Medium | Graph, Depth-First Search, Breadth-First Search, Union Find | $O(Q * (V + E)$)$ | $O(V + E)$ | [`LC0399_EvaluateDivision.java`](./LC0399_EvaluateDivision.java) |
+| 167 | 416 | PartitionEqualSubsetSum | 🟡 Medium | Algorithms | $O(N * Target)$ | $O(Target)$ | [`LC0416_PartitionEqualSubsetSum.java`](./LC0416_PartitionEqualSubsetSum.java) |
+| 168 | 421 | Maximum XOR of Two Numbers in an Array | 🟡 Medium | Array, Hash Table, Bit Manipulation, Trie | $O(32 * N)$ = $O(N)$ | $O(32 * N)$ = $O(N)$ | [`LC0421_MaximumXOR.java`](./LC0421_MaximumXOR.java) |
+| 169 | 424 | LongestRepeatingCharacterReplacement | 🟡 Medium | Algorithms | $O(N)$ | $O(1)$ (26 uppercase English letters)$ | [`LC0424_LongestRepeatingCharacterReplacement.java`](./LC0424_LongestRepeatingCharacterReplacement.java) |
+| 170 | 435 | NonOverlappingIntervals | 🟡 Medium | Algorithms | $O(N log N)$ | $O(1)$ | [`LC0435_NonOverlappingIntervals.java`](./LC0435_NonOverlappingIntervals.java) |
+| 171 | 450 | Delete Node in a BST | 🟡 Medium | Tree, Binary Search Tree, Binary Tree | $O(H)$ where H is tree height | $O(H)$ recursion stack | [`LC0450_DeleteNodeInBST.java`](./LC0450_DeleteNodeInBST.java) |
+| 172 | 452 | Minimum Number of Arrows to Burst Balloons | 🟡 Medium | Array, Greedy, Sorting | $O(N log N)$ | $O(1)$ | [`LC0452_MinArrowsBurstBalloons.java`](./LC0452_MinArrowsBurstBalloons.java) |
+| 173 | 472 | Concatenated Words | 🔴 Hard | Array, String, Dynamic Programming, Depth-First Search, Trie | $O(N * L^2)$ | $O(N * L)$ | [`LC0472_ConcatenatedWords.java`](./LC0472_ConcatenatedWords.java) |
+| 174 | 496 | Next Greater Element I | 🟢 Easy | Array, Hash Table, Stack, Monotonic Stack | $O(nums1.length + nums2.length)$ | $O(nums2.length)$ | [`LC0496_NextGreaterElementI.java`](./LC0496_NextGreaterElementI.java) |
+| 175 | 503 | Next Greater Element II | 🟡 Medium | Array, Stack, Monotonic Stack | $O(N)$ | $O(N)$ | [`LC0503_NextGreaterElementII.java`](./LC0503_NextGreaterElementII.java) |
+| 176 | 518 | Coin Change II | 🟡 Medium | Array, Dynamic Programming | $O(amount * coins.length)$ | $O(amount)$ | [`LC0518_CoinChangeII.java`](./LC0518_CoinChangeII.java) |
+| 177 | 538 | Convert BST to Greater Tree | 🟡 Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | $O(N)$ | $O(H)$ | [`LC0538_ConvertBSTToGreaterTree.java`](./LC0538_ConvertBSTToGreaterTree.java) |
+| 178 | 543 | Diameter of Binary Tree | 🟢 Easy | Tree, Depth-First Search, Binary Tree | $O(N)$ | $O(H)$ | [`LC0543_DiameterOfBinaryTree.java`](./LC0543_DiameterOfBinaryTree.java) |
+| 179 | 547 | Number of Provinces | 🟡 Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | $O(N^2)$ | $O(N)$ | [`LC0547_NumberOfProvinces.java`](./LC0547_NumberOfProvinces.java) |
+| 180 | 567 | Permutation in String | 🟡 Medium | Hash Table, Two Pointers, String, Sliding Window | $O(N)$ | $O(1)$ | [`LC0567_PermutationInString.java`](./LC0567_PermutationInString.java) |
+| 181 | 572 | Subtree of Another Tree | 🟢 Easy | Tree, Depth-First Search, String Matching, Binary Tree, Hash Function | $O(M * N)$ | $O(H)$ | [`LC0572_SubtreeOfAnotherTree.java`](./LC0572_SubtreeOfAnotherTree.java) |
+| 182 | 621 | Task Scheduler | 🟡 Medium | Array, Hash Table, Greedy, Sorting, Heap, Counting | $O(N)$ | $O(1)$ | [`LC0621_TaskScheduler.java`](./LC0621_TaskScheduler.java) |
+| 183 | 632 | Smallest Range Covering Elements from K Lists | 🔴 Hard | Array, Hash Table, Greedy, Sliding Window, Sorting, Heap | $O(N * log K)$ where N is total elements across all lists | $O(K)$ | [`LC0632_SmallestRange.java`](./LC0632_SmallestRange.java) |
+| 184 | 643 | Maximum Average Subarray I | 🟢 Easy | Array, Sliding Window | $O(N)$ | $O(1)$ | [`LC0643_MaximumAverageSubarrayI.java`](./LC0643_MaximumAverageSubarrayI.java) |
+| 185 | 648 | Replace Words | 🟡 Medium | Array, Hash Table, String, Trie | $O(Dict chars + Sentence chars)$ | $O(Dict chars)$ | [`LC0648_ReplaceWords.java`](./LC0648_ReplaceWords.java) |
+| 186 | 652 | Find Duplicate Subtrees | 🟡 Medium | Hash Table, Tree, Depth-First Search, Binary Tree | $O(N)$ | $O(N)$ | [`LC0652_FindDuplicateSubtrees.java`](./LC0652_FindDuplicateSubtrees.java) |
+| 187 | 704 | Binary Search | 🟢 Easy | Array, Binary Search | $O(log N)$ | $O(1)$ | [`LC0704_BinarySearch.java`](./LC0704_BinarySearch.java) |
+| 188 | 739 | Daily Temperatures | 🟡 Medium | Array, Stack, Monotonic Stack | $O(N)$ | $O(N)$ | [`LC0739_DailyTemperatures.java`](./LC0739_DailyTemperatures.java) |
+| 189 | 763 | Partition Labels | 🟡 Medium | Hash Table, Two Pointers, String, Greedy | $O(N)$ | $O(1)$ | [`LC0763_PartitionLabels.java`](./LC0763_PartitionLabels.java) |
+| 190 | 846 | Hand of Straights | 🟡 Medium | Array, Hash Table, Greedy, Sorting | $O(N log N)$ | $O(N)$ | [`LC0846_HandOfStraights.java`](./LC0846_HandOfStraights.java) |
+| 191 | 875 | Koko Eating Bananas | 🟡 Medium | Array, Binary Search on Answer | $O(N * log(max(piles)$)$)$ | $O(1)$ | [`LC0875_KokoEatingBananas.java`](./LC0875_KokoEatingBananas.java) |
 
 ---
 

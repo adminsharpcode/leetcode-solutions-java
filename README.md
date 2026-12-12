@@ -1,6 +1,6 @@
 # LeetCode Solutions in Java 🚀
 
-A curated collection of **197 comprehensive, production-grade Java solutions** to top LeetCode algorithm and data structure problems. Each solution includes problem statement references, algorithmic breakdowns, Big-O time and space complexity analyses, and self-contained executable `main()` test cases.
+A curated collection of **203 comprehensive, production-grade Java solutions** to top LeetCode algorithm and data structure problems. Each solution includes problem statement references, algorithmic breakdowns, Big-O time and space complexity analyses, and self-contained executable `main()` test cases.
 
 ---
 
@@ -25,7 +25,7 @@ To check current progress without submitting:
 
 ---
 
-## 📋 Problem Catalog (197 Solutions)
+## 📋 Problem Catalog (203 Solutions)
 
 | # | Problem ID | Title | Difficulty | Category / Pattern | Time Complexity | Space Complexity | Solution File |
 |---|---|---|---|---|---|---|---|
@@ -219,13 +219,19 @@ To check current progress without submitting:
 | 188 | 643 | Maximum Average Subarray I | 🟢 Easy | Array, Sliding Window | $O(N)$ | $O(1)$ | [`LC0643_MaximumAverageSubarrayI.java`](./LC0643_MaximumAverageSubarrayI.java) |
 | 189 | 648 | Replace Words | 🟡 Medium | Array, Hash Table, String, Trie | $O(Dict chars + Sentence chars)$ | $O(Dict chars)$ | [`LC0648_ReplaceWords.java`](./LC0648_ReplaceWords.java) |
 | 190 | 652 | Find Duplicate Subtrees | 🟡 Medium | Hash Table, Tree, Depth-First Search, Binary Tree | $O(N)$ | $O(N)$ | [`LC0652_FindDuplicateSubtrees.java`](./LC0652_FindDuplicateSubtrees.java) |
-| 191 | 704 | Binary Search | 🟢 Easy | Array, Binary Search | $O(log N)$ | $O(1)$ | [`LC0704_BinarySearch.java`](./LC0704_BinarySearch.java) |
-| 192 | 739 | Daily Temperatures | 🟡 Medium | Array, Stack, Monotonic Stack | $O(N)$ | $O(N)$ | [`LC0739_DailyTemperatures.java`](./LC0739_DailyTemperatures.java) |
-| 193 | 746 | Min Cost Climbing Stairs | 🟢 Easy | Array, Dynamic Programming | $O(N)$ | $O(1)$ | [`LC0746_MinCostClimbingStairs.java`](./LC0746_MinCostClimbingStairs.java) |
-| 194 | 763 | Partition Labels | 🟡 Medium | Hash Table, Two Pointers, String, Greedy | $O(N)$ | $O(1)$ | [`LC0763_PartitionLabels.java`](./LC0763_PartitionLabels.java) |
-| 195 | 846 | Hand of Straights | 🟡 Medium | Array, Hash Table, Greedy, Sorting | $O(N log N)$ | $O(N)$ | [`LC0846_HandOfStraights.java`](./LC0846_HandOfStraights.java) |
-| 196 | 875 | Koko Eating Bananas | 🟡 Medium | Array, Binary Search on Answer | $O(N * log(max(piles)$)$)$ | $O(1)$ | [`LC0875_KokoEatingBananas.java`](./LC0875_KokoEatingBananas.java) |
-| 197 | 1143 | Longest Common Subsequence | 🟡 Medium | String, Dynamic Programming | $O(M * N)$ | $O(M * N)$ | [`LC1143_LongestCommonSubsequence.java`](./LC1143_LongestCommonSubsequence.java) |
+| 191 | 684 | Redundant Connection | 🟡 Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | $O(N * alphaN)$ | $O(N)$ | [`LC0684_RedundantConnection.java`](./LC0684_RedundantConnection.java) |
+| 192 | 704 | Binary Search | 🟢 Easy | Array, Binary Search | $O(log N)$ | $O(1)$ | [`LC0704_BinarySearch.java`](./LC0704_BinarySearch.java) |
+| 193 | 739 | Daily Temperatures | 🟡 Medium | Array, Stack, Monotonic Stack | $O(N)$ | $O(N)$ | [`LC0739_DailyTemperatures.java`](./LC0739_DailyTemperatures.java) |
+| 194 | 743 | Network Delay Time | 🟡 Medium | Depth-First Search, Breadth-First Search, Graph, Heap, Shortest Path | $O(E log V)$ | $O(V + E)$ | [`LC0743_NetworkDelayTime.java`](./LC0743_NetworkDelayTime.java) |
+| 195 | 746 | Min Cost Climbing Stairs | 🟢 Easy | Array, Dynamic Programming | $O(N)$ | $O(1)$ | [`LC0746_MinCostClimbingStairs.java`](./LC0746_MinCostClimbingStairs.java) |
+| 196 | 763 | Partition Labels | 🟡 Medium | Hash Table, Two Pointers, String, Greedy | $O(N)$ | $O(1)$ | [`LC0763_PartitionLabels.java`](./LC0763_PartitionLabels.java) |
+| 197 | 787 | Cheapest Flights Within K Stops | 🟡 Medium | Dynamic Programming, Depth-First Search, Breadth-First Search, Graph, Shortest Path | $O(K * E)$ | $O(V)$ | [`LC0787_CheapestFlightsWithinKStops.java`](./LC0787_CheapestFlightsWithinKStops.java) |
+| 198 | 846 | Hand of Straights | 🟡 Medium | Array, Hash Table, Greedy, Sorting | $O(N log N)$ | $O(N)$ | [`LC0846_HandOfStraights.java`](./LC0846_HandOfStraights.java) |
+| 199 | 875 | Koko Eating Bananas | 🟡 Medium | Array, Binary Search on Answer | $O(N * log(max(piles)$)$)$ | $O(1)$ | [`LC0875_KokoEatingBananas.java`](./LC0875_KokoEatingBananas.java) |
+| 200 | 994 | Rotting Oranges | 🟡 Medium | Array, Breadth-First Search, Matrix | $O(M * N)$ | $O(M * N)$ | [`LC0994_RottingOranges.java`](./LC0994_RottingOranges.java) |
+| 201 | 1091 | Shortest Path in Binary Matrix | 🟡 Medium | Array, Breadth-First Search, Matrix | $O(N^2)$ | $O(N^2)$ | [`LC1091_ShortestPathBinaryMatrix.java`](./LC1091_ShortestPathBinaryMatrix.java) |
+| 202 | 1143 | Longest Common Subsequence | 🟡 Medium | String, Dynamic Programming | $O(M * N)$ | $O(M * N)$ | [`LC1143_LongestCommonSubsequence.java`](./LC1143_LongestCommonSubsequence.java) |
+| 203 | 1584 | Min Cost to Connect All Points | 🟡 Medium | Array, Union Find, Graph, Minimum Spanning Tree | $O(N^2)$ | $O(N)$ | [`LC1584_MinCostConnectAllPoints.java`](./LC1584_MinCostConnectAllPoints.java) |
 
 ---
 
